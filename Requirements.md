@@ -60,6 +60,7 @@ The software task is writing the code to control the operation of the microcontr
 
 # 9. Required items
 -	PC (1)
+-	Breadboard (1)
 -	Arduino microcontroller (1)
 -	Ultrasonic sensors (4)
 -	Servomotors (2)
