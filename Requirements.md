@@ -29,14 +29,17 @@ Hardware component: The hardware part is the design of a circuit which controls 
 Software component: The software component is the writing of code in arduino IDE to control the microcontroller. 
 
 # 6. Functional requirements
-Train detection 
+## Train detection
 Rationale: The sensors detect an incoming train and accordingly send signal to the microcontroller. 
+
 Fit Criterion: The train is detected once it is within a defined distance range. The train cannot be detected before it comes within the sensors range. 
-Gate closing 
+## Gate closing 
 Rationale: The servomotor should be turned to close the gate once a train is detected and stays open while the train is passing. 
+
 Fit Criterion: The gate does not close until a train is detected. Under no circumstances will the gate open while the train is passing.
-Gate opening 
+## Gate opening 
 Rationale: The servomotor should be turned to open the gate once the train has passed and stays open until a train is detected.
+
 Fit Criterion: The gate does not open until a train has passed. Under no circumstances will the gate open while the train is passing.
 
 # 7. Operational requirements
